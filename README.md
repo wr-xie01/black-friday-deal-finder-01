@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/wr-xie01/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/wr-xie01/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-A Black Friday and Cyber Monday deal finder with 47 deals, every one of
+A Black Friday and Cyber Monday deal finder with 52 deals, every one of
 them found and checked on 28 November 2026. Each deal shows its product,
 its store, a link to the product at that store, its sale price, its usual
 price, its discount, when its price was checked and where it was read —
